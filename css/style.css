@@ -1,0 +1,703 @@
+body
+{
+	background-color: Black;
+	color: White;
+	font-family: Arial, sans-serif;
+	margin: 0;
+	padding: 0;
+	isolation: isolate;
+}
+
+nav
+{
+	text-align: center;
+	padding: 25px;
+	border-bottom: 1px solid DarkSlateGray;
+}
+
+nav a
+{
+	color: White;
+	text-decoration: none;
+	font-size: 17px;
+	margin: 0px 20px;
+	display: inline-block;
+	padding: 8px 0px;
+}
+
+nav a:hover
+{
+	color: Cyan;
+}
+
+.home
+{
+	margin-top: 150px;
+	margin-left: 10%;
+	margin-right: 10%;
+	margin-bottom: 150px;
+}
+
+h1
+{
+	color: Cyan;
+	font-size: 60px;
+	font-weight: normal;
+	margin-bottom: 10px;
+}
+
+h2
+{
+	color: LightSkyBlue;
+	font-size: 25px;
+	font-weight: normal;
+}
+
+.home p
+{
+	color: Gainsboro;
+	font-size: 18px;
+	line-height: 1.8;
+	max-width: 700px;
+	margin-bottom: 35px;
+}
+
+.button
+{
+	background-color: Cyan;
+	color: Black;
+	text-decoration: none;
+	font-size: 17px;
+	font-weight: bold;
+	padding: 12px 25px;
+	border-radius: 5px;
+	display: inline-block;
+}
+
+.button:hover
+{
+	background-color: LightSkyBlue;
+}
+
+footer
+{
+	text-align: center;
+	color: Silver;
+	font-size: 12px;
+	padding: 10px;
+	border-top: 1px solid DarkSlateGray;
+}
+
+footer p
+{
+	margin: 0;
+}
+
+.about
+{
+	margin-top: 60px;
+	margin-left: 10%;
+	margin-right: 10%;
+	margin-bottom: 80px;
+	animation: fadeIn 1.2s ease;	
+}
+
+.about h1
+{
+	text-align: center;
+	font-size: 50px;
+	font-weight: normal;
+	color: Cyan;
+	text-shadow: 0px 0px 10px DeepSkyBlue;
+	margin-bottom: 40px;
+}
+
+.profile
+{
+	width: 230px;
+	height: 230px;
+	margin: auto;
+	border: 3px solid Cyan;
+	border-radius: 50%;
+	overflow: hidden;
+	box-shadow: 0px 0px 15px DeepSkyBlue;
+	transition: 0.4s;
+}
+
+.profile img
+{
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	transform: scale(1.3);
+	transform-origin: center top;
+}
+
+.profile:hover
+{
+	transform: scale(1.05);
+	box-shadow: 0px 0px 25px Cyan;
+}
+
+.about p
+{
+	color: Gainsboro;
+	font-size: 18px;
+	line-height: 1.8;
+	text-align: center;
+	max-width: 800px;
+	margin: 35px auto;
+}
+
+.about h2
+{
+	color: LightSkyBlue;
+	font-size: 25px;
+	margin-top: 45px;
+	border-bottom: 1px solid DarkSlateGray;
+	padding-bottom: 10px;
+}
+
+.about table
+{
+	width: 100%;
+	border-collapse: collapse;
+	margin-top: 20px;
+}
+
+.about th
+{
+	color: Cyan;
+	text-align: left;
+	width: 30%;
+	font-weight: normal;
+}
+
+.about td
+{
+	color: White;
+}
+
+.about th, .about td
+{
+	transition: background-color 0.3s;
+}
+
+.about tr:hover th,
+.about tr:hover td
+{
+	background-color: Cyan;
+	color: Black;
+}
+
+.about ul
+{
+	color: Gainsboro;
+	font-size: 17px;
+	line-height: 2;
+	list-style-type: square;
+}
+
+.about li
+{
+	transition: 0.3s;
+}
+
+.about li:hover
+{
+	color: Cyan;
+	padding-left: 8px;
+}
+
+.about .button
+{
+	margin-top: 30px;
+	margin-right: 15px;
+	transition: 0.3s;
+}
+
+.about .button:hover
+{
+	transform: translateY(-4px);
+	box-shadow: 0px 0px 12px DeepSkyBlue;
+}
+
+.educational
+{
+	margin-top: 60px;
+	margin-left: 10%;
+	margin-right: 10%;
+	margin-bottom: 80px;
+}
+
+.educational h1
+{
+	text-align: center;
+	font-size: 50px;
+	margin-bottom: 50px;
+}
+
+.school
+{
+	text-align: center;
+	margin-bottom: 40px;
+	padding-bottom: 30px;
+	border-bottom: 1px solid DarkSlateGray;
+}
+
+.school .uitm
+{
+	width: 250px;
+	height: auto;
+	max-width: 100%;
+}
+
+.school .secondary
+{
+	width: 150px;
+	height: 150px;
+	border-radius: 50%;
+	object-fit: contain;
+}
+
+.school .primary
+{
+	width: 150px;
+	height: 150px;
+	object-fit: contain;
+	border-radius: 10px;
+}
+
+.school ul
+{
+	list-style-type: none;
+	padding: 0;
+	margin: 0;
+	text-align: center;
+}
+
+.school li
+{
+	color: Gainsboro;
+	font-size: 17px;
+	line-height: 2;
+	transition: 0.3s;
+}
+
+.school li:hover
+{
+	color: Cyan;
+}
+
+.school img
+{
+	width: 150px;
+	height: 150px;
+	object-fit: contain;
+	margin-bottom: 10px;
+}
+
+.school h2
+{
+	color: LightSkyBlue;
+	font-size: 25px;
+}
+
+.school h3
+{
+	color: Cyan;
+	font-size: 22px;
+	font-weight: normal;
+}
+
+.school p
+{
+	color: Gainsboro;
+	font-size: 17px;
+	line-height: 1.5;
+	margin-top: 10px;
+	margin-bottom: 10px;
+}
+
+.school b, .school strong
+{
+	color: LightSkyBlue;
+}
+
+.education
+{
+	margin-top: 60px;
+	margin-left: 10%;
+	margin-right: 10%;
+	margin-bottom: 80px;
+	animation: fadeIn 1.2s ease;
+}
+
+.education h1
+{
+	text-align: center;
+	font-size: 50px;
+	font-weight: normal;
+	color: Cyan;
+	text-shadow: 0px 0px 10px DeepSkyBlue;
+	margin-bottom: 60px;
+}
+
+.education .button
+{
+	margin-top: 20px;
+	margin-right: 15px;
+	transition: 0.3s;
+}
+
+.education .button:hover
+{
+	transform: translateY(-4px);
+	box-shadow: 0px 0px 12px DeepSkyBlue;
+}
+
+.gallery
+{
+	margin-top: 60px;
+	margin-left: 10%;
+	margin-right: 10%;
+	margin-bottom: 80px;
+	animation: fadeIn 1.2s ease;
+}
+
+.gallery h1
+{
+	text-shadow: 0px 0px 10px DeepSkyBlue;
+}
+
+.gallery p
+{
+	text-align: center;
+	color: Gainsboro;
+	font-size: 18px;
+}
+
+.collection
+{
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 25px;
+	margin-top: 50px;
+	margin-bottom: 50px;
+}
+
+.photo
+{
+	border: 1px solid DarkSlateGray;
+	border-radius: 12px;
+	padding: 10px;
+	text-align: center;
+	overflow: hidden;
+	transition: 0.4s;
+}
+
+.photo img
+{
+	width: 100%;
+	height: 250px;
+	object-fit: cover;
+	display: block;
+	border-radius: 8px;
+	transition: 0.4s;
+}
+
+.photo img.childhood
+{
+	object-fit: contain;
+	background-color: Black;
+}
+
+.photo img:hover
+{
+	transform: scale(1.03);
+}
+
+.photo p
+{
+	transition: 0.3s;
+}
+
+.photo:hover
+{
+	transform: translateY(-5px);
+	border-color: Cyan;
+	box-shadow: 0px 0px 15px DeepSkyBlue;
+}
+
+.photo:hover p
+{
+	color: Cyan;
+}
+
+
+.gallery .button
+{
+	transition: 0.3s;
+}
+
+.gallery .button:hover
+{
+	transform: translateY(-4px);
+	box-shadow: 0px 0px 12px DeepSkyBlue;
+}
+
+@media screen and (max-width: 768px)
+{
+	.collection
+	{
+		grid-template-columns: 1fr;
+	}
+}
+
+.contact
+{
+	margin-top: 60px;
+	margin-left: 10%;
+	margin-right: 10%;
+	margin-bottom: 80px;
+}
+
+.contact h1
+{
+	text-align: center;
+	font-size: 50px;
+	margin-bottom: 15px;
+}
+
+.contact p
+{
+	text-align: center;
+	color: Gainsboro;
+	font-size: 18px;
+}
+
+.social
+{
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 25px;
+	margin-top: 50px;
+	margin-bottom: 50px;
+}
+
+.media
+{
+	border-radius: 12px;
+	transition: 0.4s;
+}
+
+.media img
+{
+	width: 70px;
+	height: 70px;
+	object-fit: contain;
+	border-radius: 12px;
+	transition: 0.4s;
+}
+
+.media h2
+{
+	transition: 0.3s;
+}
+
+.media:hover h2
+{
+	color: White;
+}
+
+.media p
+{
+	color: LightSkyBlue;
+	font-size: 16px;
+	overflow-wrap: anywhere;
+}
+
+.media:hover
+{
+	transform: translateY(-5px);
+	border-color: Cyan;
+	box-shadow: 0px 0px 15px DeepSkyBlue;;
+}
+
+.media:nth-child(1):hover img
+{
+	transform: rotate(10deg) scale(1.1);
+}
+
+.media:nth-child(2):hover img
+{
+	animation: bounce 0.6s ease;
+}
+
+.media:nth-child(3):hover img
+{
+	animation: shake 0.5s ease;
+}
+
+
+.contact .button
+{
+	margin-top: 20px;
+	margin-right: 15px;
+}
+
+@media screen and (max-width: 768px)
+{
+	.social
+	{
+		grid-template-columns: 1fr;
+	}
+}
+
+.home
+{
+	animation: fadeIn 1.2s ease;
+}
+
+.home h1
+{
+	font-family: "Dancing Script", cursive;
+	font-size: 75px;
+	font-weight: 600;
+	color: Cyan;
+	text-shadow: 0px 0px 10px DeepSkyBlue;
+}
+
+.home .button
+{
+	transition: 0.3s;
+}
+
+.home .button:hover
+{
+	background-color: LightSkyBlue;
+	transform: translateY(-4px);
+	box-shadow: 0px 0px 12px DeepSkyBlue;
+}
+
+nav a
+{
+	transition: color 0.3s;
+}
+
+nav a:hover
+{
+	color: Cyan;
+}
+
+@keyframes fadeIn
+{
+	from
+	{
+		opacity: 0;
+		transform: translateY(25px);
+	}
+
+	to
+	{
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+@keyframes floating
+{
+	0%
+	{
+		top: 50%;
+		left: 80%;
+	}
+
+	50%
+	{
+		top: 40%;
+		left: 75%;
+	}
+
+	100%
+	{
+		top: 50%;
+		left: 80%;
+	}
+}
+
+@keyframes bounce
+{
+	0%, 100%
+	{
+		transform: translateY(0);
+	}
+
+	50%
+	{
+		transform: translateY(-10px);
+	}
+}
+
+@keyframes shake
+{
+	0%, 100%
+	{
+		transform: translateX(0);
+	}
+
+	25%
+	{
+		transform: translateX(-5px);
+	}
+
+	75%
+	{
+		transform: translateX(5px);
+	}
+}
+
+
+
+.glow
+{
+	position: fixed;
+	top: 50%;
+	left: 80%;
+	width: 400px;
+	height: 400px;
+	background-color: DeepSkyBlue;
+	border-radius: 50%;
+	filter: blur(150px);
+	opacity: 0.3;
+	transform: translate(-50%, -50%);
+	z-index: -1;
+	pointer-events: none;
+	animation: floating 8s ease-in-out infinite;
+}
+
+nav a
+{
+	border-bottom: 2px solid transparent;
+	transition: 0.3s;
+}
+
+nav a:hover
+{
+	color: Cyan;
+	border-bottom: 2px solid Cyan;
+}
+
+nav a.active
+{
+	color: Cyan;
+	border-bottom: 2px solid Cyan;
+}
+
+@media (prefers-reduced-motion: reduce)
+{
+	.glow, .home
+	{
+		animation: none;
+	}
+}
